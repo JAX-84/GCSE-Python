@@ -1,0 +1,28 @@
+def menu():
+    print("1) Creative")
+    print("2) Survival")
+    print("3) Hardcore")
+    print("4) Adventure")
+    print("5) Exit")
+menu()
+choicevalid = False
+while choicevalid == False:
+    choice = int(input("enter your choice: "))
+    if choice == 1:
+        print("Creative selected")
+        choicevalid = True
+    elif choice == 2:
+        print("Survival selected")
+        choicevalid = True
+    elif choice == 3:
+        print("Hardcore selected")
+        choicevalid = True
+    elif choice == 4:
+        print("Adventure selected")
+        choicevalid = True
+    elif choice == 5:
+        print("exiting...")
+        choicevalid = True
+    else:
+        print("invalid choice")
+
