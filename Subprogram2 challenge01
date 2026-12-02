@@ -1,0 +1,13 @@
+def menu():
+    print("0 to exit")
+    print("1 for timetables")
+
+timestable = 0
+choice = int(input("enter your choice: "))
+if choice == 0:
+    print("bye!")
+else:
+    while timestable != 13
+    :
+        print(choice * timestable)
+        timestable = timestable + 1
