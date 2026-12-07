@@ -1,0 +1,31 @@
+def menu():
+    print("0 to exit")
+    print("1 for timetables")
+    print("2 for adding")
+    print("3 for multiplication")
+    
+def add():
+    num1 = int(input("Enter your first number: "))
+    num2 = int(input("Enter your second number: "))
+    print(num1 + num2)
+
+def multiply():
+    num1 = int(input("Enter your first number: "))
+    num2 = int(input("Enter your second number: "))
+    print(num1 * num2)
+    
+menu()
+timestable = 0
+choice = int(input("Enter your choice: "))
+if choice == 0:
+    print("bye!")
+elif choice == 2:
+    add()
+    menu()
+elif choice == 3:
+    multiply()
+    menu()
+else:
+    while timestable != 13:
+        print(choice * timestable)
+        timestable = timestable + 1
