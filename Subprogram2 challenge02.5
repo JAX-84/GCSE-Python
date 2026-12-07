@@ -1,0 +1,78 @@
+def menu():
+    print("0 to exit")
+    print("1 for timetables")
+    print("2 for adding")
+    print("3 for multiplication")
+    print("4 for subtraction")
+    print("5 for division")
+    print("6 for MOD")
+    print("7 for DIV")
+
+def timestable():
+    num1 = int(input("Enter your first number: "))
+    while timestable != 13:
+        print(num1 * timestable)
+        timestable = timestable + 1
+        
+def add():
+    num1 = int(input("Enter your first number: "))
+    num2 = int(input("Enter your second number: "))
+    print(num1 + num2)
+
+def multiply():
+    num1 = int(input("Enter your first number: "))
+    num2 = int(input("Enter your second number: "))
+    print(num1 * num2)
+
+def subtraction():
+    num1 = int(input("Enter your first number: "))
+    num2 = int(input("Enter your second number: "))
+    print(num1 - num2)
+
+def division():
+    num1 = int(input("Enter your first number: "))
+    num2 = int(input("Enter your second number: "))
+    print(num1 / num2)
+
+def MOD():
+    num1 = int(input("Enter your first number: "))
+    num2 = int(input("Enter your second number: "))
+    print(num1 % num2)
+
+def DIV():
+    num1 = int(input("Enter your first number: "))
+    num2 = int(input("Enter your second number: "))
+    print(num1 // num2)
+
+more = True
+
+menu()
+
+timestable = 0
+
+valid = False
+
+while more == True:
+    choice = int(input("Enter your choice: "))
+    while choice > 7:
+        print("incorrect choice you plum, try again")
+        menu()
+        choice = int(input("renter your choice: "))
+    if choice == 0:
+        print("bye!")
+        more = False
+    elif choice == 1:
+        timestable()
+    elif choice == 2:
+        add()
+    elif choice == 3:
+        multiply()
+    elif choice == 4:
+        subtraction()
+    elif choice == 5:
+        division()
+    elif choice == 6:
+        MOD()
+    elif choice == 7:
+        DIV()
+    menu()
