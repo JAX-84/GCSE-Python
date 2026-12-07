@@ -1,0 +1,50 @@
+def menu():
+    print("0 to exit")
+    print("1 for timetables")
+    print("2 for adding")
+    print("3 for multiplication")
+    print("4 for subtraction")
+    print("5 for division")
+    
+def add():
+    num1 = int(input("Enter your first number: "))
+    num2 = int(input("Enter your second number: "))
+    print(num1 + num2)
+
+def multiply():
+    num1 = int(input("Enter your first number: "))
+    num2 = int(input("Enter your second number: "))
+    print(num1 * num2)
+
+def subtraction():
+    num1 = int(input("Enter your first number: "))
+    num2 = int(input("Enter your second number: "))
+    print(num1 - num2)
+
+def division():
+    num1 = int(input("Enter your first number: "))
+    num2 = int(input("Enter your second number: "))
+    print(num1 / num2)
+    
+menu()
+timestable = 0
+choice = int(input("Enter your choice: "))
+if choice == 0:
+    print("bye!")
+elif choice == 2:
+    add()
+    menu()
+elif choice == 3:
+    multiply()
+    menu()
+elif choice == 4:
+    subtraction()
+    menu()
+elif choice == 5:
+    division()
+    menu()
+else:
+    while timestable != 13:
+        print(choice * timestable)
+        timestable = timestable + 1
+        
